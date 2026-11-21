@@ -28,13 +28,11 @@ Apaixonada por tecnologia, desenvolvimento de software e aprendizado contínuo.
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-ffc8dd?style=flat-square&logo=javascript&logoColor=9b5e7a)
-![React](https://img.shields.io/badge/React-d6e8ff?style=flat-square&logo=react&logoColor=5c7aaa)
-![Next.js](https://img.shields.io/badge/Next.js-e8d5f0?style=flat-square&logo=nextdotjs&logoColor=7c5c8a)
-![Node.js](https://img.shields.io/badge/Node.js-ffd6e0?style=flat-square&logo=nodedotjs&logoColor=9b5e7a)
 ![Python](https://img.shields.io/badge/Python-d6e8ff?style=flat-square&logo=python&logoColor=5c7aaa)
 ![SQL](https://img.shields.io/badge/SQL-ffe8d6?style=flat-square&logo=postgresql&logoColor=c47a5a)
 ![AWS](https://img.shields.io/badge/AWS-e8d5f0?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjN2M1YzhhIiBkPSJtMTA5IDI2LTYgMS00IDItMyA0LTEgNHEtMSAzIDIgNiAyIDMgNyA1bDYgMSA0IDMgMSAzLTIgNC02IDEtNS0xLTUtMWgtMWwtMS0xLTEgMnYybDEgMSAxIDEgNSAyIDYgMSA2LTFxMy0xIDUtM2wzLTMgMS01LTItNnEtMi0zLTYtNGwtNi0yLTUtMi0xLTNxMC0zIDItNGw1LTEgOCAxIDIgMSAxLTF2LTRsLTItMS0xLTFoLTNsLTMtMXptLTg3IDBMOSAzMGwtMSAxdjJsMSAyaDFsMS0xIDUtMSA1LTEgNiAycTMgMSAyIDd2M2wtOS0ycS02IDAtMTAgNC00IDMtNCA4IDAgNiAzIDl0OCAzcTggMCAxMy02bDEgMiAyIDIgMSAxIDEtMSAzLTF2LTNsLTEtMy0xLTNWNDBxMC03LTMtMTAtNC00LTExLTRtMTkgMS0xIDEgMSAyIDEwIDMzdjFsMiAxaDRsMS0xIDEtMiA3LTI3IDYgMjggMSAxIDIgMWgzbDItMSAxLTEgMTAtMzN2LTJsLTEtMWgtNGwtMSAxLTEgMS03IDI5LTctMjktMS0xLTItMWgtM2wtMiAxdjFsLTcgMjgtNy0yOC0xLTEtMi0xek0yMiA0N2w0IDFoM3Y2bC0xIDMtNCAyLTUgMXEtMyAxLTQtMmwtMi00IDItNXptOTYgMjZxLTcgMC0xNCA0LTIgMiAxIDJjNCAwIDE0LTIgMTYgMSAyIDItMiAxMS00IDE1cTAgMyAyIDFjNy02IDktMTkgOC0yMXpNMiA3NnEtMiAwLTEgMmE5MyA5MyAwIDAgMCAxMTQgOHEyLTMtMi0zQTEyNSAxMjUgMCAwIDEgMiA3NiIvPjwvc3ZnPg==)
+![Power BI](https://img.shields.io/badge/Power_BI-ffc8dd?style=flat-square&logo=powerbi&logoColor=9b5e7a)
+![Excel](https://img.shields.io/badge/Excel-d6f0ec?style=flat-square&logo=googlesheets&logoColor=4f8a80)
 
 </div>
 
