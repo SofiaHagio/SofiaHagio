@@ -8,7 +8,7 @@
 
 <div align="center">
 
-Full-Stack Developer | Software Engineering 
+Software Engineering Student | Python, Dados & IA 
 
 [![portfólio](https://img.shields.io/badge/%20portfólio-ffd6e0?style=for-the-badge&logoColor=9b5e7a)](https://sofiahagio.vercel.app/)
 
@@ -18,9 +18,9 @@ Full-Stack Developer | Software Engineering
 
 ### Sobre mim
 
-Estudante de Engenharia de Software na FIAP, com formação técnica em Informática pelo SENAC-SP. 
-Atualmente atuo como estagiária de TI no Grupo 3 Corações e possuo experiência anterior na Prefeitura. 
-Apaixonada por tecnologia, desenvolvimento de software e aprendizado contínuo.
+Estudante de Engenharia de Software na FIAP e estagiária de TI no Grupo 3 Corações.
+Estou direcionando meus estudos para Inteligência Artificial, com base em Python, SQL e AWS.
+Gosto de criar tecnologia que resolve problemas de pessoas reais, como o Memora, uma caixa de remédios conectada para idosos com Alzheimer.
 
 ---
  
@@ -28,11 +28,7 @@ Apaixonada por tecnologia, desenvolvimento de software e aprendizado contínuo.
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-d6e8ff?style=flat-square&logo=python&logoColor=5c7aaa)
-![SQL](https://img.shields.io/badge/SQL-ffe8d6?style=flat-square&logo=postgresql&logoColor=c47a5a)
-![AWS](https://img.shields.io/badge/AWS-e8d5f0?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjN2M1YzhhIiBkPSJtMTA5IDI2LTYgMS00IDItMyA0LTEgNHEtMSAzIDIgNiAyIDMgNyA1bDYgMSA0IDMgMSAzLTIgNC02IDEtNS0xLTUtMWgtMWwtMS0xLTEgMnYybDEgMSAxIDEgNSAyIDYgMSA2LTFxMy0xIDUtM2wzLTMgMS01LTItNnEtMi0zLTYtNGwtNi0yLTUtMi0xLTNxMC0zIDItNGw1LTEgOCAxIDIgMSAxLTF2LTRsLTItMS0xLTFoLTNsLTMtMXptLTg3IDBMOSAzMGwtMSAxdjJsMSAyaDFsMS0xIDUtMSA1LTEgNiAycTMgMSAyIDd2M2wtOS0ycS02IDAtMTAgNC00IDMtNCA4IDAgNiAzIDl0OCAzcTggMCAxMy02bDEgMiAyIDIgMSAxIDEtMSAzLTF2LTNsLTEtMy0xLTNWNDBxMC03LTMtMTAtNC00LTExLTRtMTkgMS0xIDEgMSAyIDEwIDMzdjFsMiAxaDRsMS0xIDEtMiA3LTI3IDYgMjggMSAxIDIgMWgzbDItMSAxLTEgMTAtMzN2LTJsLTEtMWgtNGwtMSAxLTEgMS03IDI5LTctMjktMS0xLTItMWgtM2wtMiAxdjFsLTcgMjgtNy0yOC0xLTEtMi0xek0yMiA0N2w0IDFoM3Y2bC0xIDMtNCAyLTUgMXEtMyAxLTQtMmwtMi00IDItNXptOTYgMjZxLTcgMC0xNCA0LTIgMiAxIDJjNCAwIDE0LTIgMTYgMSAyIDItMiAxMS00IDE1cTAgMyAyIDFjNy02IDktMTkgOC0yMXpNMiA3NnEtMiAwLTEgMmE5MyA5MyAwIDAgMCAxMTQgOHEyLTMtMi0zQTEyNSAxMjUgMCAwIDEgMiA3NiIvPjwvc3ZnPg==)
-![Power BI](https://img.shields.io/badge/Power_BI-ffc8dd?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGcgZmlsbD0iIzliNWU3YSI+PHJlY3QgeD0iMyIgeT0iMTIiIHdpZHRoPSI0IiBoZWlnaHQ9IjkiIHJ4PSIxIi8+PHJlY3QgeD0iMTAiIHk9IjciIHdpZHRoPSI0IiBoZWlnaHQ9IjE0IiByeD0iMSIvPjxyZWN0IHg9IjE3IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiLz48L2c+PC9zdmc+Cg==)
-![Excel](https://img.shields.io/badge/Excel-d6f0ec?style=flat-square&logo=googlesheets&logoColor=4f8a80)
+<img alt="Tecnologias: LLMs, RAG, LangChain, LangGraph, Bedrock, scikit-learn, Python, Pandas, SQL, Power BI, FastAPI, AWS e Git" src="https://sofiahagio-tech-stack.vercel.app/api/cards?title=Tecnologias&amp;hideTitle=true&amp;hideBg=true&amp;showBorder=false&amp;align=center&amp;fontSize=12&amp;lineHeight=10&amp;lineCount=3&amp;width=680&amp;line1=llm,LLMs,7c5c8a,e8d5f0;rag,RAG,5c7aaa,d6e8ff;langchain,LangChain,4f8a80,d6f0ec;langgraph,LangGraph,9b5e7a,ffc8dd&amp;line2=bedrock,Bedrock,c47a5a,ffe8d6;scikitlearn,scikit--learn,5c7aaa,d6e8ff;python,Python,7c5c8a,e8d5f0;pandas,Pandas,9b5e7a,ffc8dd&amp;line3=postgresql,SQL,4f8a80,d6f0ec;powerbi,Power%20BI,c47a5a,ffe8d6;fastapi,FastAPI,5c7aaa,d6e8ff;aws,AWS,7c5c8a,e8d5f0;git,Git,9b5e7a,ffc8dd" />
 
 </div>
 
