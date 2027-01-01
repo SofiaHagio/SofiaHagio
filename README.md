@@ -18,9 +18,9 @@ Software Engineering Student | Python, Dados & IA
 
 ### Sobre mim
 
-Estudante de Engenharia de Software na FIAP e estagiária de TI no Grupo 3 Corações.
-Estou direcionando meus estudos para Inteligência Artificial, com base em Python, SQL e AWS.
-Gosto de criar tecnologia que resolve problemas de pessoas reais, como o Memora, uma caixa de remédios conectada para idosos com Alzheimer.
+Estudante de Engenharia de Software na FIAP, com formação técnica em Informática pelo SENAC-SP. 
+Atualmente atuo como estagiária de TI no Grupo 3 Corações e possuo experiência anterior na Prefeitura. 
+Apaixonada por tecnologia, desenvolvimento de software e aprendizado contínuo.
 
 ---
  
